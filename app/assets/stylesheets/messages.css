@@ -87,7 +87,7 @@
   margin: 10px 0 0 0;
 }
 
-.upper-message{
+.upper-message {
   display: flex;
 }
 
@@ -102,7 +102,7 @@
   padding-left: 10px;
 }
 
-.lower-message{
+.lower-message {
   margin-top: 10px;
 }
 
@@ -140,4 +140,18 @@
   height: 50px;
   margin-left: 15px;
   padding: 0 20px;
+}
+
+.form-image {
+  font-size: 12px;
+  background-color: lightblue;
+  color: white;
+  padding: 12px;
+  width: 60px;
+  margin: 5px;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
 }
